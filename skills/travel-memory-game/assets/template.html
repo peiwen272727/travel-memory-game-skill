@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>旅行回忆漫游</title>
+<style>__GAME_STYLE__</style>
+</head>
+<body>
+<main>
+  <div id="scene" aria-hidden="true">
+    <canvas id="land"></canvas><img id="blur" alt="" hidden><img id="photo" alt="" hidden>
+  </div>
+  <header>
+    <button id="journey" title="相册与足迹"><span id="title"></span><small id="count"></small></button>
+    <button id="mini" aria-label="打开旅程地图"><canvas id="smallMap"></canvas><small id="mapKind"></small></button>
+  </header>
+  <section id="bottom">
+    <article id="card" aria-live="polite">
+      <div class="eyebrow" id="day"></div><h1 id="name"></h1>
+      <p id="note"></p>
+      <div class="row actions"><button id="zoom">看原图</button><button id="inside">进店</button><button id="talk">同行对话</button></div>
+    </article>
+    <section id="dock" aria-label="旅行控制">
+      <div id="rail"><div id="fill"></div><span id="traveler" aria-hidden="true">
+        <svg viewBox="0 0 40 51" width="37" height="47" fill="none" stroke-linecap="round">
+          <ellipse cx="20" cy="47" rx="15" ry="2.5" fill="#002e30" opacity=".42"/>
+          <g stroke-width="6"><path class="leg" d="M21 30L15 44" stroke="#a7cbd4"/><path class="leg" d="M20 30L28 44" stroke="#f9e9bc"/></g>
+          <rect x="12" y="14" width="17" height="21" rx="7" fill="#ec734e"/><rect x="7" y="16" width="10" height="16" rx="4" fill="#36565b" stroke="#fff0be"/>
+          <path d="M23 20L27 27L33 24" stroke="#ffd39b" stroke-width="4"/>
+          <circle cx="22" cy="10" r="7" fill="#ffdfb8"/><path d="M13 10Q16 -4 28 5L32 9Z" fill="#f4aa40"/>
+        </svg>
+      </span></div>
+      <div class="row controls">
+        <button id="back" aria-label="后退，长按连续走">←</button><button id="auto">自动游览</button><button id="next" aria-label="前进，长按连续走">→</button><button id="pace">步行</button>
+      </div>
+      <div class="row tools"><button id="map">路线图</button><button id="book">相册</button><button id="add">＋ 照片</button><button id="save">导出游戏</button><button id="help" aria-label="玩法说明">?</button></div>
+    </section>
+  </section>
+</main>
+<dialog id="sheet">
+  <div class="row heading"><h2 id="heading"></h2><button id="close" aria-label="关闭">✕</button></div>
+  <div id="content"></div>
+</dialog>
+<div role="status" id="toast" hidden></div>
+<script type="application/json" id="trip">__TRIP_JSON__</script>
+<script>__GAME_CODE__</script>
+</body>
+</html>

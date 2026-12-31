@@ -1,0 +1,4 @@
+interface:
+  display_name: "旅行回忆漫游"
+  short_description: "把自己的旅行照片、拍摄地点和故事做成手机和电脑都能玩的漫游游戏"
+  default_prompt: "请使用 $travel-memory-game，把我上传的旅行照片和地点做成一款可重游、会触发旧照片的漫步游戏。"
